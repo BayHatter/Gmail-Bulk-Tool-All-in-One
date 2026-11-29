@@ -47,7 +47,7 @@ Gmail Bulk Tool is being prepared for the following browsers:
 
 - Google Chrome – Coming Soon
 - Mozilla Firefox – Coming Soon
-- Microsoft Edge – Coming Soon
+- Microsoft Edge – [Install from Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/gmail-bulk-tool-%E2%80%93-all-in-/daefdenkibcceiefecheakmancjmdana)
 
 ## Install Gmail Bulk Tool
 
