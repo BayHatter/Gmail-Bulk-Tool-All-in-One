@@ -46,7 +46,7 @@ Gmail Bulk Tool is designed with user control and safety in mind.
 Gmail Bulk Tool is being prepared for the following browsers:
 
 - Google Chrome – Coming Soon
-- Mozilla Firefox – Coming Soon
+- Mozilla Firefox – [Install from Firefox Store](https://addons.mozilla.org/en-GB/firefox/addon/gmail-bulk-tool/)
 - Microsoft Edge – [Install from Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/gmail-bulk-tool-%E2%80%93-all-in-/daefdenkibcceiefecheakmancjmdana)
 
 ## Install Gmail Bulk Tool
